@@ -1,4 +1,4 @@
-# TSP for Ableton Live
+# MCP for Ableton Live
 
 [![Tests](https://github.com/TheSeasonedProgrammer/tsp-ableton/actions/workflows/tests.yml/badge.svg)](https://github.com/TheSeasonedProgrammer/tsp-ableton/actions/workflows/tests.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
